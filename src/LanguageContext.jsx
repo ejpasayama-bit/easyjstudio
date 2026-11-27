@@ -8,8 +8,9 @@ const dictionaries = {
       guidelines: "Guidelines",
       contact: "Contact"
     },
-    footer: {
-      privacy: "Privacy Policy"
+    legal: {
+      privacy: "Privacy Policy",
+      tokushoho: "Legal Notice (Japan)"
     },
     home: {
       heroTitle: "New experiences, from language learning to entertainment.",
@@ -187,8 +188,9 @@ const dictionaries = {
       guidelines: "動画投稿ガイドライン",
       contact: "お問い合わせ"
     },
-    footer: {
-      privacy: "プライバシーポリシー"
+    legal: {
+      privacy: "プライバシーポリシー",
+      tokushoho: "特定商取引法に基づく表記"
     },
     home: {
       heroTitle: "語学学習からエンタメまで、\n新しい体験を。",

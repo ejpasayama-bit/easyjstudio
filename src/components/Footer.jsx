@@ -30,10 +30,15 @@ const Footer = () => {
         </a>
       </div>
 
-      {/* プライバシーポリシー */}
-      <Link to="/privacy/l-a-n5" className="mb-4 text-sm text-slate-500 hover:text-indigo-600 hover:underline underline-offset-4 transition-colors">
-        {t.footer.privacy}
-      </Link>
+      {/* プライバシーポリシー ＆ 特定商取引法に基づく表記 */}
+      <div className="mb-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-slate-500">
+        <Link to="/privacy" className="hover:text-indigo-600 hover:underline underline-offset-4 transition-colors">
+          {t.legal.privacy}
+        </Link>
+        <Link to="/tokushoho" className="hover:text-indigo-600 hover:underline underline-offset-4 transition-colors">
+          {t.legal.tokushoho}
+        </Link>
+      </div>
 
       <p className="text-slate-400 text-sm">
         &copy; 2026 EasyJ Studio. All rights reserved.

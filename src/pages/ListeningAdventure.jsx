@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useLanguage } from '../LanguageContext';
 
 const ListeningAdventure = () => {
@@ -209,6 +210,18 @@ const ListeningAdventure = () => {
         >
           {t.lalp.ctaButton}
         </a>
+      </section>
+
+      {/* 7. このアプリのプライバシーポリシー ＆ 特定商取引法に基づく表記 */}
+      <section className="px-6 text-center">
+        <div className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm font-medium text-slate-500">
+          <Link to="/privacy/l-a-n5" className="underline underline-offset-4 hover:text-indigo-600 transition-colors">
+            {t.legal.privacy}
+          </Link>
+          <Link to="/tokushoho" className="underline underline-offset-4 hover:text-indigo-600 transition-colors">
+            {t.legal.tokushoho}
+          </Link>
+        </div>
       </section>
 
     </div>

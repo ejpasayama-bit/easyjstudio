@@ -8,6 +8,9 @@ const dictionaries = {
       guidelines: "Guidelines",
       contact: "Contact"
     },
+    footer: {
+      privacy: "Privacy Policy"
+    },
     home: {
       heroTitle: "New experiences, from language learning to entertainment.",
       heroSub: "EasyJ Studio is an independent development studio creating educational apps and interactive games that fuse Japanese culture with technology.",
@@ -183,6 +186,9 @@ const dictionaries = {
       profile: "プロフィール",
       guidelines: "動画投稿ガイドライン",
       contact: "お問い合わせ"
+    },
+    footer: {
+      privacy: "プライバシーポリシー"
     },
     home: {
       heroTitle: "語学学習からエンタメまで、\n新しい体験を。",

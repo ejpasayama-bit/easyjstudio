@@ -11,6 +11,7 @@ import Guidelines from './pages/Guidelines';
 import ListeningAdventure from './pages/ListeningAdventure';
 import MyOshiUsesTooMuchSlang from './pages/MyOshi';
 import KickstarterGuide from './pages/KickstarterGuide';
+import PrivacyLaN5 from './pages/PrivacyLaN5';
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
             <Route path="/listening-adventure" element={<ListeningAdventure />} />
             <Route path="/myoshi" element={<MyOshiUsesTooMuchSlang />} />
             <Route path="/ks-guide" element={<KickstarterGuide />} />
+            <Route path="/privacy/l-a-n5" element={<PrivacyLaN5 />} />
           </Routes>
         </main>
         <Footer />

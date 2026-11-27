@@ -1,14 +1,20 @@
-const Footer = () => (
+import { Link } from 'react-router-dom';
+import { useLanguage } from '../LanguageContext';
+
+const Footer = () => {
+  const { t } = useLanguage();
+
+  return (
   <footer className="py-12 px-8 border-t bg-white text-center">
     <div className="max-w-6xl mx-auto flex flex-col items-center">
-      
+
       {/* ストア ＆ SNSリンク (1行にまとめる) */}
       <div className="flex flex-wrap justify-center items-center gap-x-8 gap-y-4 mb-8 text-sm font-bold text-slate-600">
         <a href="https://store.steampowered.com/curator/46286769/" className="hover:text-black transition-colors">Steam</a>
         <a href="https://apps.microsoft.com/search/publisher?name=EasyJ%20Studio" className="hover:text-black transition-colors">Microsoft Store</a>
         <a href="#" className="hover:text-emerald-600 transition-colors">Google Play</a>
         <a href="#" className="hover:text-blue-500 transition-colors">App Store</a>
-        
+
         {/* X (Twitter) アイコン */}
         <a href="https://x.com/EasyJ_Studio" className="hover:text-black transition-colors flex items-center" aria-label="X (Twitter)">
           <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -24,11 +30,17 @@ const Footer = () => (
         </a>
       </div>
 
+      {/* プライバシーポリシー */}
+      <Link to="/privacy/l-a-n5" className="mb-4 text-sm text-slate-500 hover:text-indigo-600 hover:underline underline-offset-4 transition-colors">
+        {t.footer.privacy}
+      </Link>
+
       <p className="text-slate-400 text-sm">
         &copy; 2026 EasyJ Studio. All rights reserved.
       </p>
     </div>
   </footer>
-);
+  );
+};
 
 export default Footer;

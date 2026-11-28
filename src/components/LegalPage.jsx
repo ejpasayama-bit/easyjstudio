@@ -176,7 +176,8 @@ export const LegalHeading = ({ children }) => (
   <h2 className="text-xl font-bold border-b pb-2 mt-14 first:mt-0 mb-4 text-slate-900">{children}</h2>
 );
 
-const LegalPage = ({ title, lang, children }) => {
+// subtitle：見出しの下に小さく出す一文（任意）。subtitleLang はその言語（本文と違うとき）
+const LegalPage = ({ title, lang, subtitle, subtitleLang, children }) => {
   // フッターのリンクから来たときに、ページの途中から表示されないようにする
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -194,9 +195,14 @@ const LegalPage = ({ title, lang, children }) => {
   return (
     <div className="py-16 sm:py-24 px-4 sm:px-8 max-w-4xl mx-auto min-h-[60vh]">
       <article lang={lang} className="text-slate-700 leading-loose break-words">
-        <h1 className="text-2xl sm:text-3xl font-bold mb-10 text-center border-b pb-6 text-slate-900">
-          {title}
-        </h1>
+        <header className="mb-10 border-b border-slate-900 pb-6 text-center">
+          <h1 className="text-2xl sm:text-3xl font-bold text-slate-900">{title}</h1>
+          {subtitle && (
+            <p lang={subtitleLang} className="mt-4 text-xs sm:text-sm leading-relaxed text-slate-500">
+              {subtitle}
+            </p>
+          )}
+        </header>
         {children}
       </article>
     </div>

@@ -7,6 +7,9 @@
 
 export const tokushoho = {
   title: '特定商取引法に基づく表記',
+  // 見出しの下に小さく出す英文（英語でのお問い合わせ向け）
+  englishNote:
+    "This page is a disclosure required under Japan's Act on Specified Commercial Transactions. For inquiries in English, please contact info@easyjstudio.com.",
   body: `
 当方が販売する商品についての表示です。
 
